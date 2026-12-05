@@ -2,7 +2,7 @@
 專案：Word Rush 極限接龍（暫定名稱）
 Repo：lazygecko0717/word-rush-game（main）
 Pages：https://lazygecko0717.github.io/word-rush-game/
-目前版本：v0.1.6，待驗收；尚無穩定版本。
+目前版本：v0.1.7，待驗收；尚無穩定版本。
 入口：index.html，無建置步驟。
 開發前閱讀 SPEC.md、CHANGELOG.md、CONTEXT.md；若已上傳 GitHub，核對最新 Commit。不得擅自修改未要求的功能。修改後同步規格及異動記錄，未驗收不得標記穩定。
 下一步：部署 HTTPS，使用 iPhone Safari 及桌面 Chrome 驗證語音流程；確認相同字接龍及異議裁決；測試錯答、逾時、回合重設、勝負、舊語音結果隔離。不使用辭典驗證。
@@ -15,3 +15,5 @@ Pages：https://lazygecko0717.github.io/word-rush-game/
 v0.1.5 修正歸零直接扣分：一律進入最後判斷，最多等待 5 秒；模擬語音事件測試通過，尚待 iPhone 實測。
 
 v0.1.6：歸零等待結束前驗證最新已顯示的辨識候選文字（含暫時結果）；八項模擬情境通過，實機待驗收。
+
+v0.1.7：全部詞語限 2–4 字，含起始詞、手動及語音作答、逾時最後判斷；超過四字拒絕，不截斷。
